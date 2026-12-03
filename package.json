@@ -1,0 +1,55 @@
+{
+  "name": "tallyjay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A free desktop app that prints barcode and SKU labels (Code 128, UPC-A, EAN-13) on label sheets or a label printer.",
+  "license": "MIT",
+  "author": "Matthew Pitts",
+  "type": "module",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "smoke": "node scripts/start.js --smoke",
+    "test": "vitest run",
+    "icon": "node scripts/build-icon.cjs",
+    "dist": "electron-builder --win --publish never"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "electron": "45.4.1",
+    "electron-builder": "26.18.0",
+    "vitest": "5.1.1"
+  },
+  "build": {
+    "appId": "app.flockton.tallyjay",
+    "productName": "Tallyjay",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "build/icon.png",
+      "package.json",
+      "!**/*.map"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Tallyjay",
+      "artifactName": "Tallyjay-Setup.${ext}"
+    },
+    "portable": {
+      "artifactName": "Tallyjay-Portable.${ext}"
+    }
+  }
+}

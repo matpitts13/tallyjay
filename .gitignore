@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.smoke/
+graphify-out/
+.design/
+*.log
+.smoke-exe/
