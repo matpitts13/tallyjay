@@ -327,3 +327,8 @@ th:last-child {
     justify-content: center;
   }
 }
+
+/* Footer links to the other Flockton tools. */
+.foot .more-tools {
+  max-width: 75ch;
+}
