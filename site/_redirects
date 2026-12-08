@@ -1,0 +1,3 @@
+# Download links go through here so Cloudflare's request analytics can count clicks.
+/download https://github.com/matpitts13/tallyjay/releases/latest/download/Tallyjay-Portable.exe 302
+/download/setup https://github.com/matpitts13/tallyjay/releases/latest/download/Tallyjay-Setup.exe 302
